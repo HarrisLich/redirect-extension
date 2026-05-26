@@ -1,0 +1,7 @@
+{
+  "redirectFromDomains": [
+    "essentialed.com",
+    "passged.com"
+  ],
+  "redirectToUrl": "https://www.google.com/"
+}

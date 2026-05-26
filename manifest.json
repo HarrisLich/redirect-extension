@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "name": "Domain Redirect",
+  "version": "1.0.0",
+  "description": "Redirect configured root domains to a single destination URL.",
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "domain-redirect@local.extension",
+      "strict_min_version": "91.0"
+    }
+  }
+}
